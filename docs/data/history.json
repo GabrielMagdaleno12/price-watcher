@@ -1767,6 +1767,10 @@
     {
       "price": 2449.0,
       "checked_at": "2026-12-28T20:56:01.429986+00:00"
+    },
+    {
+      "price": 2449.0,
+      "checked_at": "2026-12-29T03:47:28.169065+00:00"
     }
   ],
   "https://www.kabum.com.br/produto/1004851/console-playstation-5-slim-digital-825gb-ssd-1-controle-dualsense": [
@@ -3537,6 +3541,10 @@
     {
       "price": 6146.4,
       "checked_at": "2026-12-28T20:56:01.779045+00:00"
+    },
+    {
+      "price": 6146.4,
+      "checked_at": "2026-12-29T03:47:28.368850+00:00"
     }
   ],
   "https://www.kabum.com.br/produto/880908/placa-de-video-asus-geforce-rtx-5080-tuf-gaming-oc-16gb-gddr7-256bits": [
@@ -5307,6 +5315,10 @@
     {
       "price": 13790.97,
       "checked_at": "2026-12-28T20:56:02.183730+00:00"
+    },
+    {
+      "price": 13790.97,
+      "checked_at": "2026-12-29T03:47:28.571213+00:00"
     }
   ]
 }
